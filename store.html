@@ -1,0 +1,97 @@
+<!-- بخبر المتصفح إن الملف مكتوب بمعيار HTML5 -->
+<!DOCTYPE html>
+<!-- بداية صفحة HTML وتحديد اللغة واتجاه الكتابة -->
+<html lang="en" dir="rtl">
+<head>
+    <!-- ترميز الأحرف لدعم اللغة العربية -->
+    <meta charset="UTF-8">
+    <!-- جعل الصفحة متجاوبة مع جميع الأجهزة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان الصفحة في التبويب -->
+    <title> موسيقاتي | الصفحة الرئيسية </title>
+    <!-- أيقونة الموقع -->
+    <link rel="shortcut icon" href="images/logo.ico">
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- بداية المحتوى الظاهر للمستخدم -->
+<body class="body">
+    <!-- الهيدر الرئيسي -->
+    <header class="header">
+        <!-- شعار الموقع -->
+        <img class="header__logo" src="images/logo.png" alt="خطأ" title="شعار متجر موسيقاتي" width="100" height="">
+        <!-- زر تبديل الوضع الداكن والفاتح -->
+        <button id="button" class="header__btn-dark-light-modes">Dark Mode</button>
+        <!-- قائمة التنقل -->
+        <nav class="header__nav">
+            <!-- رابط الصفحة الرئيسية -->
+            <a class="header__link" href="index.html">الصفحة الرئيسية</a>
+            <!-- رابط المتجر -->
+            <a class="header__link" href="store.html">المتجر</a>
+            <!-- رابط الهدايا -->
+            <a class="header__link" href="gifts.html">الهدايا</a>
+            <!-- رابط العروض الخاصة -->
+            <a class="header__link" href="special_offers.html">العروض الخاصة</a>
+            <!-- رابط من نحن -->
+            <a class="header__link" href="about_us.html">من نحن</a>
+            <!-- رابط التواصل -->
+            <a class="header__link" href="support.html">تواصل معنا</a>
+        </nav>
+    </header>
+    <!-- القسم الرئيسي لمحتوى الصفحة -->
+    <div class="organize">
+        <!-- حاوية عامة لترتيب العناصر -->
+        <div class="organize__container">
+            <!-- قسم الصور والأزرار -->
+            <div class="organize__images">
+                <!-- صورة البيانو -->
+                <img class="organize__img" title="piano" width="100" src="images/piano.jpg"
+                    alt="خطأ في التحميل">
+                <!-- زر عرض معلومات البيانو -->
+                <button id="a" class="organize__btn">
+                    رؤية معلومات عن البيانو
+                </button>
+                <!-- صورة الجيتار -->
+                <img class="organize__img" title="getar" width="130" src="images/getar.png"
+                    alt="خطأ في التحميل">
+                <!-- زر عرض معلومات الجيتار -->
+                <button id="b" class="organize__btn">
+                    رؤية معلومات عن الجيتار
+                </button>
+                <!-- صورة العود -->
+                <img class="organize__img" title="oud" width="100" src="images/oud.png"
+                    alt="خطأ في التحميل">
+                <!-- زر عرض معلومات العود -->
+                <button id="c" class="organize__btn">
+                    رؤية معلومات عن العود
+                </button>
+                <!-- صورة المعدات الموسيقية -->
+                <img class="organize__img" title="Musical equipment" width="140" src="images/z.jpg"
+                    alt="خطأ في التحميل">
+                <!-- زر عرض معلومات المعدات الموسيقية -->
+                <button id="d" class="organize__btn">
+                    رؤية معلومات عن المعدات الموسيقية
+                </button>
+            </div>
+        </div>
+        <!-- مشغل ملف صوتي خاص بصفحة المتجر -->
+        <audio style="display: block; margin-right: auto; margin-left: auto; margin-bottom: 30px; background-color: #000;"
+            controls src="Sounds/audio-store-page.mp3"></audio>
+        <!-- عنوان المقطع الترويجي -->
+        <b class="organize__title">
+            المقطع الترويجي المتحرك
+        </b>
+        <!-- حاوية صورة الـ GIF -->
+        <div class="organize__container--gif">
+
+            <!-- الصورة المتحركة الترويجية -->
+            <img class="organize__gif" width="400" src="images/gif.gif"
+                alt="خطأ في التحميل">
+        </div>
+    </div>
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

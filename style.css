@@ -1,0 +1,315 @@
+/* نمسك كل عناصر الصفحة */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* تنسيق النص المحدد */
+::selection {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+/* جسم الصفحة */
+.body {
+    background-color: #EDEDED;
+    color: #000;
+    font-family: Arial;
+}
+
+/* الوضع الليلي */
+.dark-mode {
+    background-color: #121212;
+    color: #fff;
+}
+
+/* الهيدر الرئيسي */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: solid 1px #DFFF00;
+    border-right: solid 1px #DFFF00;
+    border-top: solid 2px #DFFF00;
+    border-bottom: solid 2px silver;
+    background-color: #000;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+/* اللوقو */
+.header__logo {
+    margin-right: 30px;
+}
+
+/* زر تغيير الوضع */
+.header__btn-dark-light-modes {
+    font-weight: bolder;
+    padding: 5px;
+}
+
+/* قائمة التنقل */
+.header__nav {
+    display: flex;
+    gap: 40px;
+    margin-left: 150px;
+}
+
+/* روابط القائمة */
+.header__link {
+    color: #fff;
+    text-decoration: none;
+    border: solid 2px transparent;
+    padding: 10px;
+    border-radius: 6px;
+    transition: ease 0.3s;
+}
+
+/* تأثير المرور على الرابط */
+.header__link:hover {
+    border: solid 2px red;
+    background-color: #121212;
+    color: red;
+}
+
+/* صندوق النبذة */
+.overview {
+    text-align: center;
+    margin-top: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    border: solid 1px #a4c5ea;
+    background-color: #a4c5ea;
+    width: 1100px;
+    padding: 10px;
+    border-radius: 20px;
+    border: solid 1px black;
+}
+
+/* عنوان النبذة */
+.overview__title {
+    margin-top: 10px;
+    margin-right: 10px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* نص النبذة */
+.overview__paragraph {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+/* عنوان فرعي */
+.overview__subtitle {
+    margin-top: 5px;
+    border: transparent;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+/*Store Page----------------------------------------------------------------------------------------------------*/
+/* حاوية الترتيب الرئيسية */
+.organize__container {
+    margin-right: 200px;
+    border: solid 1px #a4c5ea;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #a4c5ea;
+    margin-bottom: 100px;
+    border: solid 1px black;
+}
+
+/* زر الترتيب */
+.organize__btn {
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* عنوان قسم الترتيب */
+.organize__title {
+    display: block;
+    margin-bottom: 30px;
+    border: solid 1px transparent;
+    padding: 10px;
+    width: fit-content;
+    background-color: #a4c5ea;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid 1px black;
+}
+
+/* حاوية صورة الـ GIF */
+.organize__container--gif {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+/*Gifts Page----------------------------------------------------------------------------------------------------*/
+
+/* عنوان قسم الهدايا */
+.gifts__title {
+    display: flexbox;
+    text-align: center;
+    border: solid 1px black;
+    background-color: #a4c5ea;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    width: 500px;
+    margin-right: auto;
+    margin-left: auto;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+/* حاوية الهدايا */
+.gifts {
+    display: flex;
+    align-items: center;
+    background-color: #a4c5ea;
+    border-radius: 10px;
+    border: solid 1px black;
+    justify-content: space-between;
+}
+
+/* الصورة الأولى */
+.gifts__img--one {
+    margin-right: 80px;
+}
+/*Special Offers Page----------------------------------------------------------------------------------------------------*/
+
+/* عنوان قسم العروض */
+.offers__title {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    border: 1px solid #000;
+    padding: 10px;
+    width: fit-content;
+    background-color: #a4c5ea;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* حاوية العروض */
+.offers {
+    display: flex;
+    border: solid 1px black;
+    padding: 30px;
+    width: auto;
+    border-radius: 30px;
+    background-color: #a4c5ea;
+    justify-content: space-between;
+}
+
+/* صندوق العرض */
+.offers__container--one {
+    border: solid 1px teal;
+    width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 100px 0 100px;
+}
+
+/* عنوان العرض */
+.i {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+/* نص مميز داخل العرض */
+.iii {
+    font-weight: bolder;
+}
+
+/*About Us Page----------------------------------------------------------------------------------------------------*/
+
+/* الحاوية الأولى */
+.container {
+    border: solid 1px #a4c5ea;
+    background-color: #a4c5ea;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 50px;
+    margin-bottom: 0px;
+    border: solid 1px black;
+}
+
+/* الحاوية الثانية */
+.container--two{
+    border: solid 1px #a4c5ea;
+    background-color: #a4c5ea;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    border: solid 1px black;
+}
+
+/* عنوان الحاوية */
+.container__title {
+    font-size: 20px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+/* الفقرة داخل الحاوية */
+.container__paragraph {
+    width: 1100px;
+}
+/*Support----------------------------------------------------------------------------------------------------*/
+/*حاوية لتجميع العنصار داخل صفحة تواصل معنا*/
+.contact-section{
+    display: flex;
+}
+/*بوكس اللي فيه مواقع التواصل الاجتماعي الخاصة بمتجر موسيقاتي*/
+.contact-section__social-media-box {
+    border: solid 1px black;
+    background-color: #a4c5ea;
+    width: 400px;
+    height: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: 500px;
+}
+
+/*عنوان في بوكس منصات التواصل الاجتماعي*/
+.contact-section__title {
+    display: inline-block;
+    width: fit-content;
+    border: solid 1px teal;
+    color: #fff;
+    padding: 10px;
+    background-color: teal;
+    border-radius: 10px;
+    margin: 10px;
+    border-left: solid 10px transparent;
+    transition: ease 0.3s;
+}
+/*لما تلوح فوف العنوان بل ماوس دون الضغط عليه*/
+.contact-section__title:hover {
+    border-left: red;    
+}
+/*نص التواصل الاجتماعي*/
+.contact-section__link {
+    border: 1px solid teal;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}

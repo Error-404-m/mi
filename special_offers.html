@@ -1,0 +1,106 @@
+<!-- بخبر المتصفح إن الملف مكتوب بمعيار HTML5 -->
+<!DOCTYPE html>
+<!-- بداية صفحة HTML وتحديد اللغة واتجاه الكتابة -->
+<html lang="en" dir="rtl">
+<head>
+    <!-- ترميز الأحرف لدعم اللغة العربية -->
+    <meta charset="UTF-8">
+    <!-- جعل الصفحة متجاوبة مع جميع الأجهزة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان صفحة العروض الخاصة -->
+    <title> موسيقاتي | العروض الخاصة </title>
+    <!-- أيقونة الموقع -->
+    <link rel="shortcut icon" href="images/logo.ico">
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- بداية المحتوى الظاهر للمستخدم -->
+<body class="body">
+    <!-- الهيدر الرئيسي للموقع -->
+    <header class="header">
+        <!-- شعار متجر موسيقاتي -->
+        <img class="header__logo" src="images/logo.png" alt="خطأ"
+            title="شعار متجر موسيقاتي" width="100" height="">
+        <!-- زر التبديل بين الوضع الداكن والفاتح -->
+        <button id="button" class="header__btn-dark-light-modes">
+            Dark Mode
+        </button>
+        <!-- قائمة التنقل الرئيسية -->
+        <nav class="header__nav">
+            <!-- رابط الصفحة الرئيسية -->
+            <a class="header__link" href="index.html">
+                الصفحة الرئيسية
+            </a>
+            <!-- رابط صفحة المتجر -->
+            <a class="header__link" href="store.html">
+                المتجر
+            </a>
+            <!-- رابط صفحة الهدايا -->
+            <a class="header__link" href="gifts.html">
+                الهدايا
+            </a>
+            <!-- رابط صفحة العروض الخاصة -->
+            <a class="header__link" href="special_offers.html">
+                العروض الخاصة
+            </a>
+            <!-- رابط صفحة من نحن -->
+            <a class="header__link" href="about_us.html">
+                من نحن
+            </a>
+            <!-- رابط صفحة التواصل -->
+            <a class="header__link" href="support.html">
+                تواصل معنا
+            </a>
+        </nav>
+    </header>
+    <!-- عنوان قسم العروض الخاصة -->
+    <div class="offers__title">
+        التخفيضات والبقات الحصرية التي يقدمها متجر موسيقاتي
+    </div>
+    <!-- حاوية لمشغل الصوت -->
+    <div>
+        <!-- ملف صوتي خاص بصفحة العروض -->
+        <audio
+            style="display: block; margin-right: auto; margin-left: auto; margin-bottom: 30px; background-color: #000;"
+            src="Sounds/audio-offers-page.mp3" controls>
+        </audio>
+    </div>
+    <!-- القسم الرئيسي للعروض -->
+    <div class="offers">
+        <!-- بطاقة عرض التخفيضات -->
+        <div class="offers__container--one">
+            <!-- عنوان العرض -->
+            <p class="i">
+                التخفيضات
+            </p>
+            <!-- تفاصيل التخفيضات -->
+            <p class="ii">
+                تخفيض حصري على البيانو بنسبة 30% أيضا تخفيض على الجيتار بنسبة 50%
+            </p>
+            <!-- دعوة للتسوق -->
+            <p class="iii">
+                تسوق الان
+            </p>
+        </div>
+        <!-- بطاقة عرض الباقات الحصرية -->
+        <div class="offers__container--one">
+            <!-- عنوان الباقة -->
+            <p class="i">
+                الباقات الحصرية
+            </p>
+            <!-- تفاصيل الباقة -->
+            <p class="ii">
+                عند شراء قطعتين مختلفتين الثالثة تصبح مجانا ومن اختيارك, وستحصل على هدية من قسم الهدايا عشوائية
+            </p>
+            <!-- دعوة للتسوق -->
+            <p class="iii">
+                تسوق الان
+            </p>
+        </div>
+    </div>
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

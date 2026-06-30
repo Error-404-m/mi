@@ -1,0 +1,84 @@
+<!-- بخبر المتصفح إن الملف مكتوب بمعيار HTML5 -->
+<!DOCTYPE html>
+<!-- بداية صفحة HTML وتحديد اللغة واتجاه الكتابة -->
+<html lang="en" dir="rtl">
+<head>
+    <!-- ترميز الأحرف لدعم اللغة العربية -->
+    <meta charset="UTF-8">
+    <!-- جعل الصفحة متجاوبة مع جميع الأجهزة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان صفحة الهدايا -->
+    <title> موسيقاتي | الهدايا </title>
+    <!-- أيقونة الموقع -->
+    <link rel="shortcut icon" href="images/logo.ico">
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- بداية المحتوى الظاهر للمستخدم -->
+<body class="body">
+    <!-- الهيدر الرئيسي للموقع -->
+    <header class="header">
+        <!-- شعار متجر موسيقاتي -->
+        <img class="header__logo" src="images/logo.png" alt="خطأ"
+            title="شعار متجر موسيقاتي" width="100" height="">
+        <!-- زر التبديل بين الوضع الداكن والفاتح -->
+        <button id="button" class="header__btn-dark-light-modes">
+            Dark Mode
+        </button>
+        <!-- قائمة التنقل بين صفحات الموقع -->
+        <nav class="header__nav">
+            <!-- رابط الصفحة الرئيسية -->
+            <a class="header__link" href="index.html">
+                الصفحة الرئيسية
+            </a>
+            <!-- رابط صفحة المتجر -->
+            <a class="header__link" href="store.html">
+                المتجر
+            </a>
+            <!-- رابط صفحة الهدايا -->
+            <a class="header__link" href="gifts.html">
+                الهدايا
+            </a>
+            <!-- رابط صفحة العروض الخاصة -->
+            <a class="header__link" href="special_offers.html">
+                العروض الخاصة
+            </a>
+            <!-- رابط صفحة من نحن -->
+            <a class="header__link" href="about_us.html">
+                من نحن
+            </a>
+            <!-- رابط صفحة التواصل -->
+            <a class="header__link" href="support.html">
+                تواصل معنا
+            </a>
+        </nav>
+    </header>
+    <!-- عنوان قسم الهدايا -->
+    <div class="gifts__title">
+        اكسسوارات يقدمها متجر موسيقاتي كهدايا للمشترين
+    </div>
+    <!-- حاوية لمشغل الصوت -->
+    <div>
+        <!-- ملف صوتي خاص بصفحة الهدايا -->
+        <audio
+            style="display: block; margin-right: auto; margin-left: auto; margin-bottom: 30px; background-color: #000;"
+            src="Sounds/audio-gifts-page.mp3" controls>
+        </audio>
+    </div>
+    <!-- قسم عرض صور الهدايا -->
+    <div class="gifts">
+        <!-- صورة الهدية الأولى -->
+        <img class="gifts__img--one" src="images/1.jpg"
+            alt="اكسسوار موسيقي">
+        <!-- صورة الهدية الثانية -->
+        <img class="gifts__img-two" src="images/2.jpg"
+            alt="اكسسوار موسيقي">
+        <!-- صورة الهدية الثالثة -->
+        <img class="gifts__img--three" src="images/3.png"
+            alt="اكسسوار موسيقي">
+    </div>
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

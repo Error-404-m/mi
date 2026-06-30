@@ -1,0 +1,64 @@
+<!-- بخبر المتصفح إن الملف مكتوب بمعيار HTML5 -->
+<!DOCTYPE html>
+<!-- بداية صفحة HTML وتحديد اللغة واتجاه الكتابة من اليمين لليسار -->
+<html lang="en" dir="rtl">
+<head>
+    <!-- ترميز الأحرف لدعم العربية واللغات الثانية -->
+    <meta charset="UTF-8">
+    <!-- بخلي الصفحة متجاوبة مع شاشات الجوال والأجهزة المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان الصفحة اللي بظهر بالتبويب -->
+    <title> موسيقاتي | الصفحة الرئيسية </title>
+    <!-- أيقونة الموقع اللي بتظهر بالتبويب -->
+    <link rel="shortcut icon" href="images/logo.ico">
+    <!-- ربط ملف التنسيقات CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- بداية المحتوى الظاهر للمستخدم -->
+<body class="body">
+    <!-- الهيدر الرئيسي للموقع -->
+    <header class="header">
+        <!-- شعار متجر موسيقاتي -->
+        <img class="header__logo" src="images/logo.png" alt="خطأ" title="شعار متجر موسيقاتي" width="100" height="">
+        <!-- زر التبديل بين الوضع الداكن والفاتح -->
+        <button id="button" class="header__btn-dark-light-modes">Dark Mode</button>
+        <!-- قائمة التنقل الرئيسية -->
+        <nav class="header__nav">
+            <!-- رابط الصفحة الرئيسية -->
+            <a class="header__link" href="index.html">الصفحة الرئيسية</a>
+            <!-- رابط صفحة المتجر -->
+            <a class="header__link" href="store.html">المتجر</a>
+            <!-- رابط صفحة الهدايا -->
+            <a class="header__link" href="gifts.html">الهدايا</a>
+            <!-- رابط صفحة العروض الخاصة -->
+            <a class="header__link" href="special_offers.html">العروض الخاصة</a>
+            <!-- رابط صفحة من نحن -->
+            <a class="header__link" href="about_us.html">من نحن</a>
+            <!-- رابط صفحة التواصل -->
+            <a class="header__link" href="support.html">تواصل معنا</a>
+        </nav>
+    </header>
+    <!-- قسم النظرة العامة عن المتجر -->
+    <div class="overview">
+        <!-- عنوان قسم النظرة العامة -->
+        <p class="overview__title">
+            نظرة عامة شاملة وسريعة عن متجر موسيقاتي
+        </p>
+        <!-- فقرة تعريفية عن المتجر ومنتجاته -->
+        <p class="overview__paragraph">
+            يقدم لكم متجر "موسيقاتي" الأصول الأصلية المتكاملة لكل عازف ومهندس صوت في الأردن. تصفح مجموعتنا المختارة بعناية والتي تشمل آلات البيانو الكلاسيكية، والقيثارات الصوتية، والعود الشرقي الفاخر، بالإضافة إلى حزمة متكاملة من معدات الاستوديو والهندسة الصوتية الحديثة (كالميكروفونات وسماعات المونيتور والمكسرات). ولا تنسَ مشاهدة مقطعنا الترويجي المتحرك في الأسفل، والذي قمنا بتطويره خصيصاً ليعكس هوية المتجر البصرية ويمنحكم لمحة سريعة وحيوية عن جودة وعراقة ما نقدمه
+        </p>
+        <!-- عبارة تشجع المستخدم على التسوق -->
+        <div class="overview__subtitle">
+            تسوق الان
+        </div>
+        <!-- حاوية لمشغل الصوت -->
+        <div>
+            <!-- مشغل ملف صوتي للموقع -->
+            <audio style="margin-top: 20px" controls src="Sounds/audio-home-page.mp3"></audio>
+        </div>
+    </div>
+    <!-- ربط ملف JavaScript لإضافة التفاعلات -->
+    <script src="script.js"></script>
+</body>
+</html>

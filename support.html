@@ -1,0 +1,89 @@
+<!-- بخبر المتصفح إن الملف مكتوب بمعيار HTML5 -->
+<!DOCTYPE html>
+<!-- بداية صفحة HTML وتحديد اللغة واتجاه الكتابة -->
+<html lang="en" dir="rtl">
+<head>
+    <!-- ترميز الأحرف -->
+    <meta charset="UTF-8">
+    <!-- جعل الصفحة متجاوبة مع جميع الأجهزة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان صفحة تواصل معنا -->
+    <title> موسيقاتي | تواصل معنا </title>
+    <!-- أيقونة الموقع -->
+    <link rel="shortcut icon" href="images/logo.ico">
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- بداية المحتوى الظاهر للمستخدم -->
+<body class="body">
+    <!-- الهيدر الرئيسي للموقع -->
+    <header class="header">
+        <!-- شعار متجر موسيقاتي -->
+        <img class="header__logo" src="images/logo.png" alt="خطأ"
+            title="شعار متجر موسيقاتي" width="100" height="">
+        <!-- زر التبديل بين الوضع الداكن والفاتح -->
+        <button id="button" class="header__btn-dark-light-modes">
+            Dark Mode
+        </button>
+        <!-- قائمة التنقل الرئيسية -->
+        <nav class="header__nav">
+            <!-- رابط الصفحة الرئيسية -->
+            <a class="header__link" href="index.html">
+                الصفحة الرئيسية
+            </a>
+            <!-- رابط صفحة المتجر -->
+            <a class="header__link" href="store.html">
+                المتجر
+            </a>
+            <!-- رابط صفحة الهدايا -->
+            <a class="header__link" href="gifts.html">
+                الهدايا
+            </a>
+            <!-- رابط صفحة العروض الخاصة -->
+            <a class="header__link" href="special_offers.html">
+                العروض الخاصة
+            </a>
+            <!-- رابط صفحة من نحن -->
+            <a class="header__link" href="about_us.html">
+                من نحن
+            </a>
+            <!-- رابط صفحة التواصل -->
+            <a class="header__link" href="support.html">
+                تواصل معنا
+            </a>
+        </nav>
+    </header>
+    <!-- القسم الرئيسي للتواصل -->
+    <div class="contact-section">
+        <!-- حاوية نموذج التواصل -->
+        <div>
+            <!-- تضمين نموذج Google Form داخل الصفحة -->
+            <iframe width="500" height="600"
+                src="https://docs.google.com/forms/d/e/1FAIpQLSdxvCi872wleL0fBv3HEOtIzPzJqo9K_INL-Fy489ehoBvucA/viewform?usp=publish-editor"
+                frameborder="0"></iframe>
+        </div>
+        <!-- صندوق مواقع التواصل الاجتماعي -->
+        <div class="contact-section__social-media-box">
+            <!-- عنوان القسم -->
+            <h3 class="contact-section__title">
+                مواقع التواصل الاجتماعي الخاصة بمتجر موسيقاتي
+            </h3>
+            <!-- رابط الإنستغرام -->
+            <h5 class="contact-section__link">
+                www.instagram.com/mosiqati
+            </h5>
+            <!-- رابط الفيسبوك -->
+            <h5 class="contact-section__link">
+                www.facebook.com/mosiqati
+            </h5>
+            <!-- رابط لينكدإن -->
+            <h5 class="contact-section__link">
+                www.linkedin.com/mosiqati
+            </h5>
+        </div>
+    </div>
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
